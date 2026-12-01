@@ -64,6 +64,9 @@ export default function ContactForm() {
         <label htmlFor="contact-message" className="mb-2 block text-sm font-medium text-[var(--soil)]">
           Your message
         </label>
+        <p className="mb-3 text-sm leading-relaxed text-[var(--muted)]">
+          Tell me a little about your question, what you’re curious about, or what you’d like to discuss.
+        </p>
         <textarea
           id="contact-message"
           name="message"
