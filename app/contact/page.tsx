@@ -8,44 +8,56 @@ export default function ContactPage() {
           Write to Aanavik
         </h1>
         <p className="mt-8 max-w-3xl text-xl leading-relaxed text-[var(--muted)] sm:text-2xl">
-          Have a question, an idea, a perspective to share, or something you
-          would like to explore together? I’d be glad to hear from you.
+          Have a question, an observation, or something you’re curious about?
+          I’d be glad to hear from you.
         </p>
       </header>
 
       <section className="mt-14 max-w-3xl">
         <h2 className="font-serif text-3xl leading-tight text-[var(--soil)] sm:text-4xl">
-          What might we explore together?
+          What are you exploring?
         </h2>
         <p className="mt-5 text-lg leading-relaxed text-[var(--muted)]">
-          I’m interested in thoughtful questions and collaborations that connect
-          science, living systems and everyday experience. Some areas I’m
-          especially drawn to include:
+          You might be exploring a question about your health, wellbeing or
+          performance; thinking about a garden or growing space; curious about
+          how gardens, food and microbes connect with human health; or
+          interested in research, ideas and collaborations.
         </p>
-        <ul className="mt-5 space-y-3 text-lg leading-relaxed text-[var(--muted)]">
-          <li>
-            <span className="font-medium text-[var(--soil)]">Research and evidence:</span>{" "}
-            making sense of complex questions in biology, health and ageing.
-          </li>
-          <li>
-            <span className="font-medium text-[var(--soil)]">Living systems:</span>{" "}
-            microbiomes, fermentation, gardens and the relationships that help
-            systems thrive.
-          </li>
-          <li>
-            <span className="font-medium text-[var(--soil)]">Human health:</span>{" "}
-            preventive healthcare, personalisation and the conditions that shape
-            wellbeing.
-          </li>
-          <li>
-            <span className="font-medium text-[var(--soil)]">Ideas and communication:</span>{" "}
-            writing, science communication and interdisciplinary projects that
-            bring different perspectives together.
-          </li>
-        </ul>
         <p className="mt-5 text-lg leading-relaxed text-[var(--muted)]">
-          This isn’t an exhaustive list. If your question sits between fields,
-          that may be all the more interesting.
+          Perhaps you’re trying to make sense of conflicting information,
+          separate what is relevant and credible from everything available
+          online, or understand what it might mean in the context of your own
+          circumstances.
+        </p>
+        <p className="mt-5 text-lg leading-relaxed text-[var(--muted)]">
+          At Aanavik, I’m interested in connecting evidence with context — and
+          translating understanding into practical, personalised and actionable
+          possibilities.
+        </p>
+        <p className="mt-5 text-lg leading-relaxed text-[var(--muted)]">
+          You don’t need to have a fully formed proposal. Sometimes a good
+          question is enough to start a conversation.
+        </p>
+      </section>
+
+      <section className="mt-12 max-w-3xl border-t border-[var(--line)] pt-8">
+        <h2 className="font-serif text-2xl leading-tight text-[var(--soil)] sm:text-3xl">
+          A note on health-related enquiries
+        </h2>
+        <p className="mt-4 text-base leading-relaxed text-[var(--muted)]">
+          I’m a scientist, not a physician. Aanavik explores evidence, makes
+          sense of information and considers how it applies to individual
+          circumstances. I can help identify relevant questions, interpret
+          information, understand possible connections and explore practical
+          approaches to health and wellbeing. This is not a substitute for
+          medical advice, diagnosis or treatment.
+        </p>
+        <p className="mt-4 text-base leading-relaxed text-[var(--muted)]">
+          Your physician remains an essential part of the process. Aanavik is
+          intended to complement clinical care, not replace it or take
+          physicians out of the loop. Medical decisions should always be made
+          in consultation with an appropriately qualified healthcare
+          professional.
         </p>
       </section>
 
